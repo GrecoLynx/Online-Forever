@@ -3,7 +3,7 @@ import json
 import requests
 import websockets
 
-TOKEN = ""
+TOKEN = "MTUzNTkyNDc3MDU0ODM1MTAwNw.GAm9Hi.TIEI2kGVploa4DZ8xyvpL1m10KCDJuo82-6Alg"
 STATUS = "online"  # online / dnd / idle
 CUSTOM_STATUS = ".gg/rsl13"  # Leave empty if you don't want a custom status
 USE_EMOJI = False
